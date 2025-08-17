@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+</head>
+<body style="font-family: Arial, sans-serif; background-color: #f0f2f5; display: flex; justify-content: center; align-items: center; min-height: 100vh; margin: 0;">
+    <div class="login-container" style="background-color: #fff; padding: 40px; border-radius: 10px; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); width: 350px; text-align: center;">
+        <h2 style="margin-bottom: 30px; color: #333;">Sign In</h2>
+        <div class="input-box" style="margin-bottom: 20px;">
+            <input type="text" class="input-field" placeholder="Email" autocomplete="off" required 
+                   style="width: calc(100% - 24px); padding: 12px; border: 1px solid #ddd; border-radius: 5px; font-size: 16px;">
+        </div>
+        <div class="input-box" style="margin-bottom: 20px;">
+            <input type="password" class="input-field" placeholder="Password" autocomplete="off" required 
+                   style="width: calc(100% - 24px); padding: 12px; border: 1px solid #ddd; border-radius: 5px; font-size: 16px;">
+        </div>
+        <div class="forgot" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 25px; font-size: 14px;">
+            <section style="display: flex; align-items: center;">
+                <input type="checkbox" id="check" style="margin-right: 8px;">
+                <label for="check" style="color: #555;">Remember Me</label>
+            </section>
+            <section>
+                <a href="#" style="color: #007bff; text-decoration: none;">Forgot password?</a>
+            </section>
+        </div>
+        <div class="input-submit">
+            <button type="submit" class="submit-btn" 
+                    style="width: 100%; padding: 12px; background-color: #007bff; color: #fff; border: none; border-radius: 5px; font-size: 18px; font-weight: bold; cursor: pointer; transition: background-color 0.3s ease;">
+                Sign In
+            </button>
+        </div>
+        <div class="sign-up-link" style="margin-top: 25px; font-size: 14px; color: #555;">
+            <p>Don't have an account? <a href="#" style="color: #007bff; text-decoration: none; font-weight: bold;">Sign up</a></p>
+        </div>
+    </div>
+</body>
+</html>
